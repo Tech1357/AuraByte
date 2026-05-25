@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AuraByte — Digital Dining Experience</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="aurabyte.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div id="cursor">
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast">
+  <div class="toast-dot"></div>
+  <span id="toast-msg">Added to order</span>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">Aura<span>Byte</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">Story</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#specials">Specials</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#reservation" class="nav-cta">Reserve</a></li>
+  </ul>
+  <button class="hamburger" id="ham" aria-label="Menu">
+    <span class="ham-line"></span>
+    <span class="ham-line"></span>
+    <span class="ham-line"></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-lines"></div>
+
+  <div class="orb-plate">
+    <div class="plate-ring"></div>
+    <div class="plate-ring"></div>
+    <div class="plate-ring"></div>
+    <div class="plate-img"><span style="display:block;animation:counter-rotate 30s linear infinite reverse">🍕</span></div>
+  </div>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow">Est. 2019 · Hyderabad</p>
+    <h1 class="hero-title">
+      AURA<br>BYTE
+      <em>where code meets cuisine</em>
+    </h1>
+    <p class="hero-sub">A multi-sensory dining experience blending avant-garde gastronomy with digital artistry. Every dish is an algorithm of flavour.</p>
+    <div class="hero-actions">
+      <a href="#menu" class="btn-primary"><span>Explore Menu</span></a>
+      <a href="#reservation" class="btn-ghost">Reserve a Table</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    Scroll
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip" aria-hidden="true">
+  <div class="marquee-inner">
+    <span class="marquee-item">Wood-Fired Pizzas <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Artisan Pasta <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Craft Cocktails <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Chef's Table <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Live Kitchen <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Seasonal Ingredients <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Private Dining <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Wood-Fired Pizzas <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Artisan Pasta <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Craft Cocktails <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Chef's Table <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Live Kitchen <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Seasonal Ingredients <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Private Dining <span class="marquee-dot"></span></span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-visual reveal">
+    <div class="about-img-main">
+      <div class="about-img-main-inner">🍝</div>
+    </div>
+    <div class="about-img-accent">
+      <div class="about-img-accent-inner">🍷</div>
+    </div>
+    <div class="about-badge">
+      <div class="about-badge-inner">
+        <small>since</small>
+        2019
+      </div>
+    </div>
+  </div>
+  <div class="about-text">
+    <span class="section-label reveal">Our Philosophy</span>
+    <h2 class="section-title reveal reveal-delay-1">Authentic<br>Flavours,<br><em>Digital Soul</em></h2>
+    <p class="about-desc reveal reveal-delay-2">AuraByte was born from a love of Italian tradition and a passion for the modern. Our kitchen breathes fire and data — each recipe a handcrafted algorithm perfected over years, served in a space where warm stone walls meet cool neon accents.</p>
+    <p class="about-desc reveal reveal-delay-3">We source every ingredient with obsessive care, from San Marzano tomatoes flown in weekly to hyper-local Telangana herbs that give our dishes their unmistakable Hyderabadi twist.</p>
+    <div class="about-stats">
+      <div class="reveal reveal-delay-1">
+        <div class="stat-num" data-count="48">0</div>
+        <div class="stat-label">Menu Items</div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="stat-num" data-count="12">0</div>
+        <div class="stat-label">Awards Won</div>
+      </div>
+      <div class="reveal reveal-delay-3">
+        <div class="stat-num" data-count="6">0</div>
+        <div class="stat-label">Years Running</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="menu-header">
+    <div>
+      <span class="section-label reveal">From Our Kitchen</span>
+      <h2 class="section-title reveal reveal-delay-1">The <em>Menu</em></h2>
+    </div>
+    <div class="menu-tabs reveal">
+      <button class="tab active" data-tab="pizzas">Pizzas</button>
+      <button class="tab" data-tab="pasta">Pasta</button>
+      <button class="tab" data-tab="drinks">Drinks</button>
+    </div>
+  </div>
+
+  <div class="menu-grid" id="menu-grid">
+    <!-- Injected by JS -->
+  </div>
+</section>
+
+<!-- SPECIALS -->
+<section id="specials">
+  <div class="specials-text">
+    <span class="section-label reveal">Chef's Picks</span>
+    <h2 class="section-title reveal reveal-delay-1">Tonight's<br><em>Specials</em></h2>
+    <p class="about-desc reveal reveal-delay-2">Hand-selected by Head Chef Ayaan Mehra each evening, crafted from the morning's finest market finds.</p>
+    <ul class="specials-list reveal reveal-delay-3">
+      <li class="special-item">
+        <span class="special-num">01</span>
+        <div>
+          <div class="special-name">Black Truffle Bisonte</div>
+          <div class="special-desc">Wagyu ragu, shaved truffle, aged parmigiano, truffle oil emulsion</div>
+        </div>
+        <span class="special-price">₹1,980</span>
+      </li>
+      <li class="special-item">
+        <span class="special-num">02</span>
+        <div>
+          <div class="special-name">Coastal Burrata Flatbread</div>
+          <div class="special-desc">Stracciatella, heirloom tomato, basil ash, Malabar sea salt</div>
+        </div>
+        <span class="special-price">₹1,220</span>
+      </li>
+      <li class="special-item">
+        <span class="special-num">03</span>
+        <div>
+          <div class="special-name">Smoked Lamb Risotto</div>
+          <div class="special-desc">Carnaroli rice, slow-smoked lamb shoulder, gremolata, crispy capers</div>
+        </div>
+        <span class="special-price">₹1,650</span>
+      </li>
+      <li class="special-item">
+        <span class="special-num">04</span>
+        <div>
+          <div class="special-name">Citrus Panna Cotta</div>
+          <div class="special-desc">Saffron tuile, yuzu curd, candied kumquat, micro herbs</div>
+        </div>
+        <span class="special-price">₹680</span>
+      </li>
+    </ul>
+  </div>
+  <div class="specials-visual reveal">
+    <div class="plate-halo"></div>
+    <div class="plate-halo"></div>
+    <div class="plate-halo"></div>
+    <div class="big-plate">🥩</div>
+    <div class="floating-ingredient" style="animation-duration:12s;animation-delay:0s">🌿</div>
+    <div class="floating-ingredient" style="animation-duration:16s;animation-delay:-4s">🧄</div>
+    <div class="floating-ingredient" style="animation-duration:10s;animation-delay:-8s">🍋</div>
+    <div class="floating-ingredient" style="animation-duration:14s;animation-delay:-6s">🧂</div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="exp-header">
+    <span class="section-label reveal">What We Offer</span>
+    <h2 class="section-title reveal reveal-delay-1">The <em>Experience</em></h2>
+  </div>
+  <div class="exp-grid">
+    <div class="exp-card reveal">
+      <span class="exp-icon">🔥</span>
+      <h3 class="exp-title">Live Fire Kitchen</h3>
+      <p class="exp-desc">Watch your meal come alive in our open-concept kitchen with wood-fired ovens reaching 485°C.</p>
+    </div>
+    <div class="exp-card reveal reveal-delay-1">
+      <span class="exp-icon">🍾</span>
+      <h3 class="exp-title">Curated Wine Bar</h3>
+      <p class="exp-desc">Over 200 labels from small-batch Italian estates and emerging New World producers.</p>
+    </div>
+    <div class="exp-card reveal reveal-delay-2">
+      <span class="exp-icon">👨‍🍳</span>
+      <h3 class="exp-title">Chef's Table</h3>
+      <p class="exp-desc">An intimate 8-seat counter experience where Chef Ayaan cooks exclusively for your party.</p>
+    </div>
+    <div class="exp-card reveal reveal-delay-3">
+      <span class="exp-icon">🎶</span>
+      <h3 class="exp-title">Ambient Soundscape</h3>
+      <p class="exp-desc">Curated live jazz and electronic sessions every Friday & Saturday evening from 8 PM.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gallery-header">
+    <span class="section-label reveal">Our Space</span>
+    <h2 class="section-title reveal reveal-delay-1">Inside <em>AuraByte</em></h2>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gallery-item">
+      <div class="gallery-bg"></div>
+      <div class="gallery-inner">🍕</div>
+      <div class="gallery-overlay"><div class="gallery-zoom">⊕</div></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-bg gallery-bg-2"></div>
+      <div class="gallery-inner">🍝</div>
+      <div class="gallery-overlay"><div class="gallery-zoom">⊕</div></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-bg gallery-bg-3"></div>
+      <div class="gallery-inner">🥂</div>
+      <div class="gallery-overlay"><div class="gallery-zoom">⊕</div></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-bg gallery-bg-4"></div>
+      <div class="gallery-inner">🍷</div>
+      <div class="gallery-overlay"><div class="gallery-zoom">⊕</div></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-bg gallery-bg-5"></div>
+      <div class="gallery-inner">🧁</div>
+      <div class="gallery-overlay"><div class="gallery-zoom">⊕</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section id="reservation">
+  <div class="res-text">
+    <span class="section-label reveal">Book a Table</span>
+    <h2 class="section-title reveal reveal-delay-1">Reserve<br>Your <em>Evening</em></h2>
+    <p class="res-desc reveal reveal-delay-2">Whether it's an intimate dinner for two or a private celebration, we craft every reservation into a memory.</p>
+    <div class="res-contact reveal reveal-delay-3">
+      <div class="res-contact-item">
+        <div class="res-contact-icon">📍</div>
+        <div>
+          <div class="res-contact-label">Address</div>
+          <div class="res-contact-val">Level 4, One Horizon Centre, Gachibowli, Hyderabad 500032</div>
+        </div>
+      </div>
+      <div class="res-contact-item">
+        <div class="res-contact-icon">📞</div>
+        <div>
+          <div class="res-contact-label">Phone</div>
+          <div class="res-contact-val">+91 40 6600 2400</div>
+        </div>
+      </div>
+      <div class="res-contact-item">
+        <div class="res-contact-icon">⏰</div>
+        <div>
+          <div class="res-contact-label">Hours</div>
+          <div class="res-contact-val">Tue–Sun  12:00 PM – 11:30 PM</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="res-form-wrap reveal reveal-delay-1">
+    <div class="res-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" placeholder="Arjun">
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" placeholder="Sharma">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" placeholder="+91 98765 43210">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Date</label>
+          <input type="date">
+        </div>
+        <div class="form-group">
+          <label>Time</label>
+          <select>
+            <option value="">Select time</option>
+            <option>12:00 PM</option>
+            <option>1:00 PM</option>
+            <option>7:00 PM</option>
+            <option>7:30 PM</option>
+            <option>8:00 PM</option>
+            <option>8:30 PM</option>
+            <option>9:00 PM</option>
+            <option>9:30 PM</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Guests</label>
+        <select>
+          <option>1 Guest</option>
+          <option>2 Guests</option>
+          <option>3 Guests</option>
+          <option>4 Guests</option>
+          <option>5–8 Guests</option>
+          <option>Private Event (9+)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Special Requests</label>
+        <textarea rows="3" placeholder="Dietary needs, celebrations, preferences…"></textarea>
+      </div>
+      <button class="form-submit" id="reserve-btn">Confirm Reservation →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand">Aura<span>Byte</span></div>
+      <p class="footer-tagline">"Every bite tells a story<br>written in fire and flavour."</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn" aria-label="Instagram">IG</a>
+        <a href="#" class="social-btn" aria-label="Twitter">TW</a>
+        <a href="#" class="social-btn" aria-label="Facebook">FB</a>
+        <a href="#" class="social-btn" aria-label="YouTube">YT</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigate</div>
+      <ul class="footer-links">
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#specials">Chef's Specials</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Information</div>
+      <ul class="footer-links">
+        <li><a href="#">Private Dining</a></li>
+        <li><a href="#">Gift Cards</a></li>
+        <li><a href="#">Catering</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Press</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Opening Hours</div>
+      <ul class="footer-links" style="gap:0.6rem">
+        <li><a href="#" style="cursor:default">Monday — Closed</a></li>
+        <li><a href="#" style="cursor:default">Tue–Thu  12–11 PM</a></li>
+        <li><a href="#" style="cursor:default">Fri–Sat  12–12 AM</a></li>
+        <li><a href="#" style="cursor:default">Sunday  12–10 PM</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 AuraByte. All rights reserved.</span>
+    <span>Crafted with 🔥 in Hyderabad</span>
+  </div>
+</footer>
+
+<script src="aurabyte.js"></script>
+</body>
+</html>
